@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 214848,
-    "path": "\\\\?\\C:\\github\\poiesis\\national-convention-centre-canberra\\dist\\national-convention-centre-canberra.10d",
+    "path": "\\/?/<workspace>/poiesis\\national-convention-centre-canberra/dist\\national-convention-centre-canberra.10d",
     "sha256": "0ee5e3746c750fcbd00fa0429099cad927acec32d783bbf62ed2f63c2e1ad3ed"
   },
   "textures": {

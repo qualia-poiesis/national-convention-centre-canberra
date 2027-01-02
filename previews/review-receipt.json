@@ -2,21 +2,21 @@
   "projection": {
     "active_harmonic_order": 12,
     "bounds_max": [
-      183.75,
-      28.280000686645508,
-      183.75
+      187.40870666503906,
+      28.620874404907227,
+      187.40870666503906
     ],
     "bounds_min": [
-      -183.75,
-      0.0,
-      -183.75
+      -187.40870666503906,
+      -0.01589583232998848,
+      -187.40870666503906
     ],
     "camera_aspect": 1.0,
-    "camera_distance": 734.4603881835938,
+    "camera_distance": 749.0687255859375,
     "camera_fit_margin": 1.0800000429153442,
     "camera_target": [
       0.0,
-      14.140000343322754,
+      14.302489280700684,
       0.0
     ],
     "colors": "canonical-SurfaceReading",
@@ -42,9 +42,9 @@
         0.40824830532073975
       ]
     },
-    "materials": "canonical-MAT1",
+    "materials": "canonical-MAT5",
     "normals": "authored",
-    "requested_camera_distance": 734.4603881835938,
+    "requested_camera_distance": 749.0687255859375,
     "screen_space_ao_available": true,
     "screen_space_ao_radius_m": 0.05000000074505806,
     "screen_space_ao_samples": 12,
@@ -52,69 +52,74 @@
     "shadows_available": true,
     "tangents": "absent-renderer-derived",
     "texture_coordinates": "absent",
-    "triangle_count": 12624,
-    "vertex_count": 6438,
+    "triangle_count": 57744,
+    "vertex_count": 28998,
     "vertical_tan_half_fov": 0.4142135679721832
   },
   "renderer": "QualiaDB webizen-render::VolumetricRenderer / PortalGpu native offscreen path",
   "schema": "synth.native-10d-preview/v1",
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
-    "bytes": 214848,
-    "path": "\\/?/<workspace>/poiesis\\national-convention-centre-canberra/dist\\national-convention-centre-canberra.10d",
-    "sha256": "0ee5e3746c750fcbd00fa0429099cad927acec32d783bbf62ed2f63c2e1ad3ed"
+    "bytes": 808448,
+    "path": "\\\\?\\C:\\github\\poiesis\\national-convention-centre-canberra\\dist\\national-convention-centre-canberra.10d",
+    "sha256": "7ce762d0834e755abed2d01334b93626604ac3859179fc959c0677da7909146b"
   },
   "textures": {
-    "status": "no HMC supplied; renderer fallback textures may be used"
+    "asset_key": "outputs/national-convention-centre-canberra.10d",
+    "auto_discovered": true,
+    "hmc_path": "\\\\?\\C:\\github\\poiesis\\national-convention-centre-canberra\\dist\\national-convention-centre-canberra.hmc",
+    "hmc_sha256": "c3a2dfd3fe24dd413020fee7d2e61d3346ae97dcf205ff65f24c0255755185bf",
+    "requested": 0,
+    "resident": 0
   },
   "views": [
     {
-      "bytes": 211784,
-      "camera_distance_applied": 734.4603881835938,
-      "camera_distance_requested": 734.4603881835938,
+      "bytes": 680294,
+      "camera_distance_applied": 749.0687255859375,
+      "camera_distance_requested": 749.0687255859375,
       "camera_pitch": 0.2800000011920929,
       "camera_target": [
         0.0,
-        14.140000343322754,
+        14.302489280700684,
         0.0
       ],
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
-      "height": 2048,
-      "sha256": "2e8ab5e8c042efa88af426348bbac426dcd589c7146b6d56e4035b5419750aeb",
-      "width": 2048
+      "height": 768,
+      "sha256": "a402839fecc44a7a2325aada75fc4c928e10b5abb10370e020c95bb75cb53c1f",
+      "width": 768
     },
     {
-      "bytes": 154469,
-      "camera_distance_applied": 734.4603881835938,
-      "camera_distance_requested": 734.4603881835938,
+      "bytes": 672927,
+      "camera_distance_applied": 749.0687255859375,
+      "camera_distance_requested": 749.0687255859375,
       "camera_pitch": 0.11999999731779099,
       "camera_target": [
         0.0,
-        14.140000343322754,
+        14.302489280700684,
         0.0
       ],
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
-      "height": 2048,
-      "sha256": "be6a09839033538f8f1f4cc29468f7c1fe22363de4283ea514c43ebbd89774aa",
-      "width": 2048
+      "height": 768,
+      "sha256": "dfd9555e779e9a15043cb9c71ecca353a2a6c89a7849cb109c634acff115e170",
+      "width": 768
     },
     {
-      "bytes": 167600,
-      "camera_distance_applied": 734.4603881835938,
-      "camera_distance_requested": 734.4603881835938,
+      "bytes": 674338,
+      "camera_distance_applied": 749.0687255859375,
+      "camera_distance_requested": 749.0687255859375,
       "camera_pitch": 0.11999999731779099,
       "camera_target": [
         0.0,
-        14.140000343322754,
+        14.302489280700684,
         0.0
       ],
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
-      "height": 2048,
-      "sha256": "8e5cb67853e852952ae221e0cb745e42997997f3c91a151c181ae7d3afaba12c",
-      "width": 2048
+      "height": 768,
+      "sha256": "8d087bbd53886693d1a5109ae67b71f8670ff006a907da0fb69822c24cde9de3",
+      "width": 768
     }
   ]
 }
